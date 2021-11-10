@@ -1,37 +1,20 @@
-Welcome to the new-pac wiki!
-## Goflyway免费账号/节点（长期更新）
+## ************************自由上网方法************************
 
-### 翻墙后推荐网站：
-
-google.com(谷歌；搜索类） dongtaiwang.com(动态网；新闻及网址导航类）  youtube.com(油管；视频类）  ntdtv.com(新唐人；视频新闻娱乐类）    epochtimes.com（大纪元；新闻类）   aboluowang.com(阿波罗新闻网；新闻类） bannedbook.org（禁书网；书籍类）   soundofhope.org（希望之声国际广播电台）  zh-cn.shenyun.com（神韵；文化艺术类） tuidang.org（三退保平安）
+                               一键翻墙浏览器
 
 
-***
+永久免费。免安装，无需设置，解压后使用。稳定、流畅、高速、不限流量，长期更新。
 
-### 自己搭建服务器教程（SS、v2ray、brook、trojan、wireguard vpn） 
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/%E5%9B%BE%E6%A0%87.PNG)
 
-**图文教程，步骤详细，适合新手**
 
-[自建ss/ssr服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAss%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) 
-[自建v2ray服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAv2ray%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) 
-[自建brook服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAbrook%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) 
-[自建trojan服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAtrojan%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) 
-[自建WireGuard VPN服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAWireGuard-VPN%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) 
+**介绍**：clash、v2ray、SSR、SS-plugin、FreeGate、无界，适合windows操作系统，比如：xp、win7、win8、win10系统。压缩包文件的格式是7z，如果解压出错，用7解压软件来解压（[7z解压软件下载地址](https://sparanoid.com/lab/7z/)）。
 
-[一键搭建科学上网工具ProxySU](https://github.com/Alvin9999/new-pac/wiki/%E4%B8%80%E9%94%AE%E6%90%AD%E5%BB%BA%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91%E5%B7%A5%E5%85%B7ProxySU)
+**注意**：软件都是采用加密方式的，但为了更稳定、更安全的翻墙，建议卸载国产杀毒软件，至少翻墙时不要用它们！因为很多国产杀毒软件，比如360安全卫生、360杀毒软件、腾讯管家、金山卫士等不仅仅会起干扰作用，造成软件无法正常使用或速度变慢，它们与防火墙还有千丝万缕的关系！可以用国外的杀毒软件[avast](http://files.avast.com/iavs9x/avast_free_antivirus_setup_offline.exe)，防火墙[simplewall](https://github.com/henrypp/simplewall/releases/download/v.2.3.4/simplewall-2.3.4-setup.exe)，清理软件[wisecare365](http://downloads.wisecleaner.com/soft/WiseCare365.exe)，它们都是免费的，而且不会干扰电脑运行。
 
-VPS推荐：
+**选择指南**：clash、v2ray、SSR、SS-plugin、FreeGate、无界可以按照顺序依次尝试。由于国内网络环境不同、地区不同，封锁强度会不同，所以使用效果会有差别，有的地区几乎所有的软件都能使用，有的只能用几款，因此具体哪款软件适合你的网络环境，需要你自己来尝试。xp系统只能用低内核版。
 
-[Vultr](https://www.vultr.com/?ref=7048874) （vps最低2.5美元/月，vultr全球17个服务器位置可选，包括日本、韩国、新加坡、洛杉矶、德国、荷兰等。支持支付宝和paypal付款。）
-
-<a href="https://www.vultr.com/?ref=7048874"><img src="https://www.vultr.com/media/banners/banner_728x90.png" width="728" height="90"></a>
-
-***
-
-### 免费Goflyway节点/账号列表（长期更新）
-
-**YouTube频道推荐**： [文昭谈古论今](https://www.youtube.com/channel/UCtAIPjABiQD3qjlEl1T5VpA/featured)  [天亮時分](https://www.youtube.com/channel/UCjvjNeHndz4PGs9JXhzdHqw/videos)  [江峰时刻](https://www.youtube.com/channel/UCa6ERCDt3GzkvLye32ar89w/videos)  [新闻看点-李沐阳](https://www.youtube.com/channel/UCPMqbkR35zZV1ysWGXJPW-w/videos)   [财经冷眼](https://www.youtube.com/c/%E8%B4%A2%E7%BB%8F%E5%86%B7%E7%9C%BC/videos) [文昭思绪飞扬](https://www.youtube.com/channel/UCTu_hTaVf3DJMpMIyOAq2Ew/videos) [老高与小茉](https://www.youtube.com/channel/UCMUnInmOkrWN4gof9KlhNmQ/videos) 
-
+**YouTube频道推荐**： [文昭谈古论今](https://www.youtube.com/channel/UCtAIPjABiQD3qjlEl1T5VpA/featured) [天亮時分](https://www.youtube.com/channel/UCjvjNeHndz4PGs9JXhzdHqw/videos)  [江峰时刻](https://www.youtube.com/channel/UCa6ERCDt3GzkvLye32ar89w/videos)  [新闻看点-李沐阳](https://www.youtube.com/channel/UCPMqbkR35zZV1ysWGXJPW-w/videos)   [财经冷眼](https://www.youtube.com/c/%E8%B4%A2%E7%BB%8F%E5%86%B7%E7%9C%BC/videos) [文昭思绪飞扬](https://www.youtube.com/channel/UCTu_hTaVf3DJMpMIyOAq2Ew/videos) [老高与小茉](https://www.youtube.com/channel/UCMUnInmOkrWN4gof9KlhNmQ/videos) 
 
 **真相视频推荐**：第51届哥伦布国际电影电视节荣誉奖——《伪火》  [在线观看](http://cn.ntdtv.com/gb/2014/01/07/a24016.html)  [本地观看&下载](http://video1.freeair777.club/%E4%BC%AA%E7%81%AB.mp4)
 
@@ -39,74 +22,62 @@ VPS推荐：
 
 ***
 
-**windows电脑系统的网友可以下载最新的自由门和无界，抗封锁性更强。自由门7.97版[下载地址1](https://tr101.free4444.xyz/fg797p.zip) [下载地址2](https://tr71.free4444.xyz/fg797p.zip) 无界21.32版[下载地址1](https://tr101.free4444.xyz/u2132.exe) [下载地址2](https://tr71.free4444.xyz/u2132.exe)**
+**备用网址：https://tr1.freeair888.club**
 
-
-**北京时间2021年11月8日19点11分更新账号。禁止使用账号进行BT下载、滥发垃圾邮件、DDOS攻击！BT下载会导致服务器被投诉版权而被封！如果不能看到最新的账号信息，把浏览器缓存清理一下。**
-
-备用网址：https://tr1.freeair888.club/Goflyway免费账号 
-
-备用网址：https://hub.fastgit.org/Alvin9999/new-pac/wiki/Goflyway免费账号 
+**备用网址：https://hub.fastgit.org/Alvin9999/new-pac/wiki**
 
 ***
 
-IP：108.61.218.27
+**近期重要更新提示**：
 
-端口：12345
+**北京时间2021年10月20日：更新谷歌高内核版浏览器内核到95。**
 
-密码：dongtaiwang.com
+......
 
-客户端协议：HTTP
+**北京时间2021年11月10日：云端更新集合版clash工具ip1、ip2、ip3、ip4、ip5，v2ray工具ip1、ip2配置信息，按照使用说明更新ip即可同步。**
 
-***
-
-
-### Goflyway客户端下载：
-
-**一、电脑版**
-
-Goflyway Windows图形界面客户端 [下载地址1](https://tr61.free4444.xyz/Goflyway.7z) [下载地址2](https://tr21.free4444.xyz/Goflyway.7z) 操作方法和ss/ssr客户端类似。下载后解压出来，打开Goflyway文件夹里面的GoflywayTools.exe客户端，填写**上面最新的goflyway账号信息**后，点击“启动”按钮，浏览器代理设置成http 127.0.0.1 8100即可。
-
-![](https://cdn.jsdelivr.net/gh/Alvin9999/PAC/goflyway/gy1.png)
-
-![](https://cdn.jsdelivr.net/gh/Alvin9999/PAC/goflyway/goflyway-001.jpg)
-
-**目前只有Windows图形界面的客户端，其它电脑系统，比如Mac、Linux要使用命令行来使用。**
+**提醒**：win10系统的防火墙可能会起网络阻碍作用，如果多款工具更新ip后无法正常使用，可以把防火墙和杀毒软件关闭再试试看。集合版中Etgo工具使用时可能会触发windows defender，允许即可。如果无法自动启动谷歌浏览器，打开电脑任务管理器，将“Google Chrome”后台进程结束，重新启动代理工具即可。
 
 ***
 
-Mac和Linux系统的电脑可以参考下面的**goflyway命令行**使用方法：
+[谷歌翻墙浏览器95高内核版](https://github.com/Alvin9999/new-pac/wiki/%E9%AB%98%E5%86%85%E6%A0%B8%E7%89%88) （2021年10月20日更新浏览器内核到95）
 
-[下载命令行客户端](https://github.com/coyove/goflyway/releases)。
+[谷歌翻墙浏览器低内核版](https://github.com/Alvin9999/new-pac/wiki/%E4%BD%8E%E5%86%85%E6%A0%B8%E7%89%88) （2021年7月18日更新自由门版本7.97；2021年7月15日更新集合版和无界版21.32）
 
-**如果账号是HTTP协议，用以下命令：**
+[火狐翻墙浏览器](https://github.com/Alvin9999/new-pac/wiki/%E7%81%AB%E7%8B%90%E7%BF%BB%E5%A2%99%E6%B5%8F%E8%A7%88%E5%99%A8)（2021年7月18日更新自由门版本7.97；2021年7月15日更新集合版和无界版21.32）
 
-启动命令：./goflyway -up="服务器地址:端口" -k="密码" -l=":8100"
+[iOS翻墙方法](https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6)（2021年11月4日更新）
 
-Mac：cloudflare 里面 SSL/TLS 菜单里面关闭成off。
+[iOS注册美区Apple ID教程](https://github.com/Alvin9999/new-pac/wiki/iOS%E6%B3%A8%E5%86%8C%E7%BE%8E%E5%8C%BAApple-ID%E6%95%99%E7%A8%8B) (2020年3月14日发布)
 
-**如果账号是CDN协议，用以下命令：**
+[安卓手机版](https://github.com/Alvin9999/new-pac/wiki/%E5%AE%89%E5%8D%93%E6%89%8B%E6%9C%BA%E7%89%88)（2021年11月4日更新SpeedUpVPNv5.1.1、V2ray VPN v6.1、神州明见App、聚缘阁Appj603、自由门VPN1.3）
 
-启动命令：./goflyway -up="cf://服务器地址:端口" -k="密码" -l=":8100"
+[Mac翻墙方法](https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E7%94%B5%E8%84%91MAC%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6)（2020年11月1日增加Mac使用Wine运行Windows软件教程）
 
-Mac：cloudflare 里面 SSL/TLS 菜单里面 选上 Flexible，不要关闭成off。
+[Linux系统翻墙方法](https://github.com/Alvin9999/new-pac/wiki/Linux%E7%B3%BB%E7%BB%9F%E7%BF%BB%E5%A2%99%E6%96%B9%E6%B3%95) （2020年11月1日增加Linux使用Wine运行Windows软件教程）
 
-**二、安卓版**
+[直翻通道](https://github.com/Alvin9999/new-pac/wiki/%E7%9B%B4%E7%BF%BB%E9%80%9A%E9%81%93) （2021年11月4日更新）
 
-首先我们下载aligned-signed.apk[下载地址](https://github.com/coyove/goflyway/releases/download/2.0.0rc1/ss-align-signed.apk)
+[谷歌镜像](https://github.com/Alvin9999/new-pac/wiki/%E8%B0%B7%E6%AD%8C%E9%95%9C%E5%83%8F) （2021年11月4日更新）
 
-下载安装后继续。注意：因为 Goflyway 安卓客户端是基于 Shadowsocks 安卓客户端修改而来的，所以与 SS 客户端无法共存。
+[平板电脑翻墙方法](https://github.com/Alvin9999/new-pac/wiki/%E5%B9%B3%E6%9D%BF%E7%94%B5%E8%84%91%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6)（2020年2月23日更新）
 
-打开 Goflyway 安卓客户端后，可以看到一个默认的账号，因为 Goflyway 安卓客户端是基于 Shadowsocks 安卓客户端修改而来的，所以此处的默认账户实际上是 Shadowsocks 安卓客户端自带的 SS 账号，你只要删除或者修改该默认账户。
+[自建SS/SSR服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAss%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) （2021年3月22日更新高阶篇教程）
 
-![](https://raw.githubusercontent.com/Alvin9999/pac2/master/goan2.png)
+[自建v2ray服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAv2ray%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) （2021年11月8日更新）
 
-加密方式不能改，路由选项只能设置为：全局。但是"分应用"VPN 还是能用的，可以指定哪些应用走代理。
+[自建brook服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAbrook%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) （2020年9月8日更新安装方法）
+
+[自建trojan服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAtrojan%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) （2020年10月15日增加域名购买教程）
+
+[自建WireGuard服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAWireGuard-VPN%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) （2020年3月8日更新创建多账号方法）
+
+[一键搭建科学上网工具ProxySU](https://github.com/Alvin9999/new-pac/wiki/%E4%B8%80%E9%94%AE%E6%90%AD%E5%BB%BA%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91%E5%B7%A5%E5%85%B7ProxySU) （2021年11月7日更新）
+
+[路由器翻墙](https://github.com/Alvin9999/new-pac/wiki/%E8%B7%AF%E7%94%B1%E5%99%A8%E7%BF%BB%E5%A2%99) （2019年9月29日发布）
+
+[YouTube下载1080教程](https://github.com/Alvin9999/new-pac/wiki/YouTube%E4%B8%8B%E8%BD%BD1080%E6%95%99%E7%A8%8B) （2021年8月24日更新）
 
 ***
 
-[其它翻墙方法](https://github.com/Alvin9999/new-pac/wiki/)
-
-***
-
-有问题可以发邮件至海外邮箱kebi2014@gmail.com
+有问题可以[发帖](https://github.com/Alvin9999/new-pac/issues)反馈，或者发邮件到海外邮箱kebi2014@gmail.com进行反馈。
